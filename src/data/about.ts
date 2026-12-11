@@ -31,9 +31,9 @@ export const headerLinks: HeaderLink[] = [
 ];
 
 export const aboutLead =
-  'Stony Brook B.S. in information systems, 2026. now pursuing an M.S. in computer science at Georgia Tech.';
+  'stony brook B.S. in information systems, 2026. now pursuing an M.S. in computer science at georgia tech.';
 
 export const aboutBody = [
-  'what i admire about software is that it’s open-ended: with just an idea, you can build anything. In the past, I’ve held internships, won podium placements in hackathons, and built projects, each a step toward being an engineer who can bridge the gap between imagination and product.',
+  'what i admire about software is that it’s open-ended: with just an idea, you can build anything. in the past, i’ve held internships, won podium placements in hackathons, and built projects, each a step toward being an engineer who can bridge the gap between imagination and product.',
   'outside of tech, another passion is learning skills! some examples i’ve been getting into include cooking and video editing, both of which have a similarity to my interest of how ideas can take you anywhere. i take pride in my ability to learn, and I’m proudest when i do something challenging. ',
 ];

@@ -4,7 +4,6 @@ import type { Entry } from './experience';
 
 export type { Entry };
 
-// undergrad first, then grad
 export const education: Entry[] = [
   {
     id: 'stonybrook',
@@ -20,7 +19,7 @@ export const education: Entry[] = [
     org: 'Georgia Institute of Technology',
     title: 'M.S. Computer Science',
     date: 'expected Dec 2028',
-    blurb: "online master's (OMSCS), in progress.",
+    bullets: ["online master's (OMSCS), in progress"],
     logo: gatechLogo,
   },
 ];
