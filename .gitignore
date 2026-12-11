@@ -29,8 +29,32 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# planning and design references (kept local only)
-.claude/
-CLAUDE.md
+# local notes, references and tooling (not committed)
 PLAN.md
 design/
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+.mcp.json
+.cursor/
+.cursorrules
+.cursorignore
+.windsurf/
+.windsurfrules
+.clinerules
+.roo/
+.kiro/
+.junie/
+.continue/
+.codex/
+.gemini/
+.aider*
+.specstory/
+.copilot/
+.github/copilot-instructions.md
+.github/instructions/
+.github/prompts/
+.github/chatmodes/
+.github/modernize/
